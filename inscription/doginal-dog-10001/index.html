@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en" class="__variable_7319e9">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Doginal Dogs Marketplace</title>
+<meta name="theme-color" content="#f8e49e">
+<link rel="icon" href="/favicon.png">
+<link rel="stylesheet" href="/_next/static/css/2b73516ee8149ee1.css">
+<style>
+  [hidden] { display: none !important; }
+  dialog { margin: auto; padding: 0; border: 0; background: transparent; color: #fff; width: min(28rem, calc(100vw - 2rem)); }
+  dialog::backdrop { background: rgba(0, 0, 0, .8); }
+  [aria-expanded="true"] .chevron { transform: rotate(180deg); }
+</style>
+</head>
+<body>
+<header class="fixed top-0 left-0 right-0 z-40 bg-black/20 backdrop-blur-md border-b border-white/10">
+  <div class="max-w-6xl mx-auto px-3 sm:px-4 py-3 sm:py-4"><div class="flex items-center justify-between gap-2 sm:gap-4">
+    <a class="flex items-center flex-shrink-0 cursor-pointer" href="/"><img alt="Doginal Dogs" width="100" height="40" class="pixelated sm:hidden" src="/logo.png"><img alt="Doginal Dogs" width="150" height="60" class="pixelated hidden sm:block" src="/logo.png"></a>
+    <div class="relative flex-1 max-w-md">
+      <div class="relative">
+        <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="absolute left-2 sm:left-3 top-1/2 transform -translate-y-1/2 text-white/40 w-4 h-4" aria-hidden="true"><path d="m21 21-4.34-4.34"></path><circle cx="11" cy="11" r="8"></circle></svg>
+        <input data-search type="text" placeholder="Search..." aria-label="Search dogs" class="w-full bg-stone-800/30 border border-white/10 rounded-xl pl-8 sm:pl-10 pr-2 sm:pr-4 h-12 sm:h-auto sm:py-2.5 text-white text-base sm:text-sm placeholder-white/40 focus:border-[#f8e49e] focus:outline-none transition-colors">
+      </div>
+      <div data-results hidden class="fixed sm:absolute top-[72px] sm:top-full left-3 right-3 sm:left-0 sm:right-0 mt-0 sm:mt-2 bg-stone-900 border border-white/20 rounded-xl shadow-2xl z-50 max-h-96 overflow-y-auto p-2"></div>
+    </div>
+    <button data-wallet aria-label="Open wallet" class="btn-primary flex items-center justify-center w-12 h-12 sm:w-auto sm:h-auto p-0 sm:px-6 sm:py-3 sm:space-x-2 flex-shrink-0"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="h-7 w-7 sm:h-5 sm:w-5" aria-hidden="true"><path d="M19 7V4a1 1 0 0 0-1-1H5a2 2 0 0 0 0 4h15a1 1 0 0 1 1 1v4h-3a2 2 0 0 0 0 4h3a1 1 0 0 0 1-1v-2a1 1 0 0 0-1-1"></path><path d="M3 5v14a2 2 0 0 0 2 2h15a1 1 0 0 0 1-1v-4"></path></svg><span class="hidden sm:inline-block font-medium text-base">Open wallet</span></button>
+  </div></div>
+</header>
+
+<main class="flex-1 pt-32 pb-24"><div class="max-w-6xl mx-auto px-4">
+  <div class="flex items-center space-x-4 mb-8">
+    <a href="/" aria-label="Back to all dogs" class="text-white/60 hover:text-white transition-colors"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="w-6 h-6" aria-hidden="true"><path d="m12 19-7-7 7-7"></path><path d="M19 12H5"></path></svg></a>
+    <div><h1 data-name class="text-white text-xl sm:text-3xl font-bold"></h1><p data-id class="text-white/60 text-sm"></p></div>
+  </div>
+  <div data-content class="grid grid-cols-1 lg:grid-cols-2 gap-8 mb-8">
+    <div class="space-y-4">
+      <div class="relative aspect-square rounded-xl overflow-hidden border border-white/10 bg-black">
+        <img data-image alt="" class="w-full h-full object-cover pixelated" style="position:absolute;inset:0;image-rendering:pixelated">
+        <div class="absolute top-4 right-4 bg-emerald-500 text-white px-3 py-1 rounded-lg text-sm font-semibold shadow-lg">Listed</div>
+      </div>
+      <div class="grid grid-cols-2 gap-4"><a href="payment.html" target="_blank" rel="noreferrer noopener">
+   <button class="col-span-2 bg-[#f8e49e] text-black font-semibold py-3 px-6 rounded-lg hover:bg-[#ffefbb] transition-colors">Buy Now</button>
+</a></div>
+    </div>
+    <div class="space-y-6">
+      <div class="bg-stone-800/30 border border-white/10 rounded-xl p-6">
+        <h2 class="text-white text-xl font-bold mb-4">Details</h2>
+        <div class="space-y-3">
+          <div class="flex justify-between items-center"><span class="text-white/60">Dog ID</span><span data-number class="text-white font-semibold text-lg"></span></div>
+          <div class="flex justify-between items-center"><span class="text-white/60">Listed Price</span><div class="text-right"><div class="flex items-center space-x-2"><img alt="DOGE" width="16" height="16" src="/DOGE.svg"><span data-price class="text-white font-semibold"></span></div><span data-usd class="text-white/60 text-sm"></span></div></div>
+          <div class="flex justify-between items-center"><span class="text-white/60">Owner</span><span data-owner class="text-xs sm:text-sm font-semibold" style="color:rgba(255,255,255,.8)"></span></div>
+        </div>
+      </div>
+      <div class="bg-stone-800/30 border border-white/10 rounded-xl p-6">
+        <div class="flex items-center justify-between mb-4"><h2 class="text-white text-xl font-bold">Traits</h2><span data-trait-count class="text-white/40 text-sm"></span></div>
+        <div data-traits class="grid grid-cols-2 gap-3"></div>
+        <div class="border-t border-white/10 pt-4 mt-4"><div class="flex justify-between items-center rounded-lg px-4 py-3" style="background:rgba(28,25,23,.5);border:1px solid rgba(255,255,255,.08)"><span class="text-white/60">Rarity Rank</span><span data-rank class="font-semibold text-white"></span></div></div>
+      </div>
+      <div class="bg-stone-800/30 border border-white/10 rounded-xl overflow-hidden">
+        <button data-tech-toggle aria-expanded="false" class="w-full p-6 flex items-center justify-between text-left hover:bg-white/5 transition-colors"><h2 class="text-white text-xl font-bold">Technical Details</h2><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" class="chevron w-5 h-5 text-white/60" aria-hidden="true"><path d="m6 9 6 6 6-6"></path></svg></button>
+        <div data-tech hidden class="px-6 pb-6 space-y-3">
+          <div class="flex justify-between items-center"><span class="text-white/60">Listing ID</span><span data-tech-id class="text-white text-sm"></span></div>
+          <div class="flex justify-between items-center"><span class="text-white/60">Listed on</span><span data-tech-listed class="text-white text-sm"></span></div>
+          <div class="flex justify-between items-center"><span class="text-white/60">Inscription</span><span class="text-white text-sm">Not inscribed</span></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div></main>
+
+<footer class="fixed bottom-0 left-0 right-0 z-40 bg-black/95 backdrop-blur-sm border-t border-white/10 shadow-2xl"><div class="max-w-6xl mx-auto px-4 py-3"><div class="flex items-center justify-between gap-3"><img alt="Doginal Dogs" width="70" height="28" class="pixelated flex-shrink-0" src="/logo.png"><div class="flex items-center gap-3"><a target="_blank" rel="noopener noreferrer" class="text-white/70 hover:text-white transition-colors text-xs sm:text-sm" href="https://doginaldogs.com">Website</a><a target="_blank" rel="noopener noreferrer" class="text-white/70 hover:text-white transition-colors text-xs sm:text-sm" href="https://x.com/doginaldogs">X</a><a target="_blank" rel="noopener noreferrer" class="text-white/70 hover:text-white transition-colors text-xs sm:text-sm" href="https://discord.gg/doginaldogs">Discord</a></div></div></div></footer>
+
+<dialog data-dialog aria-labelledby="dialog-title"><div class="bg-stone-900 border border-white/20 rounded-xl p-6">
+  <h2 id="dialog-title" data-dialog-title class="text-white text-xl font-bold mb-4"></h2>
+  <div data-dialog-body class="mb-6"></div>
+  <button data-dialog-close class="w-full bg-[#f8e49e] text-black font-semibold py-3 px-6 rounded-lg hover:bg-[#ffefbb] transition-colors">Close</button>
+</div></dialog>
+<script src="/local-dogs.js"></script>
+<script src="/dog-page.js"></script>
+</body>
+</html>
